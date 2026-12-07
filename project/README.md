@@ -347,18 +347,17 @@ references, not spending limits.
 For example, `O=80` and `S=2B` earn 85/100; cost at or below B earns all ten
 efficiency points. Changing case content does not automatically change B.
 
-The official set stays at 120 cases. Each team's accepted five cases replace its
-assigned contribution slots; they do not add cases to the total or replace the
-fixed Public examples. Team contributions and independent Hidden cases are
-managed separately. All cases receive equal outcome weight.
+The official set stays at 120 cases. Each team's five accepted cases fill its
+contribution slots. The 30 Public cases stay fixed. The instructor selects the
+60 independent Hidden cases so the full set has 40 cases at each difficulty.
 
-All levels have equal outcome weight:
+Every case has the same outcome weight. Each difficulty contributes up to 30 points.
 
 ```text
-Basic /30    = mean Basic outcome /90 divided by 3
-Reactive /30 = mean Reactive outcome /90 divided by 3
-Forecast /30 = mean Forecast outcome /90 divided by 3
-Total /100   = Basic + Reactive + Forecast + API efficiency /10
+Basic /30    = mean Basic outcome out of 90 divided by 3
+Reactive /30 = mean Reactive outcome out of 90 divided by 3
+Forecast /30 = mean Forecast outcome out of 90 divided by 3
+Total /100   = Basic + Reactive + Forecast + API efficiency
 ```
 
 Criterion and difficulty columns are two views of the same score, not extra
@@ -380,9 +379,9 @@ or final submission:
 1. Run `python submit.py --output submissions/team_solution.zip`. This contains
    `solution/config.py`, `solution/prompts.py`, `solution/policy.py` and the
    generated source manifest.
-2. Build your five-case ZIP using [CASE_GUIDE.md](CASE_GUIDE.md). Include it even
-   if the cases are unchanged. This contains data, replay witnesses and a manifest,
-   not additional solver code.
+2. Build your five-case ZIP using [CASE_GUIDE.md](CASE_GUIDE.md). Choose the
+   difficulty of each case. Include the ZIP even if the cases are unchanged.
+   It contains the case data, replay witnesses and a manifest.
 
 Cases are submitted continuously through **December 7, 2026 (KST), inclusive**.
 From December 8, attach the same accepted case content with new solver versions.

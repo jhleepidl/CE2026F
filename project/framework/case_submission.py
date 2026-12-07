@@ -15,7 +15,7 @@ import re
 import stat
 import zipfile
 
-from .fp_cases import FP_VERSION, fp_hash
+from .fp_cases import FP_TIERS, FP_VERSION, fp_hash
 from .fp_world import FP_TOOL_DURATIONS
 
 PACK_SCHEMA = "travel-case-pack-v1"
@@ -25,7 +25,7 @@ PACK_FILES = ("cases.json", "witnesses.json", "CASE_MANIFEST.json")
 MAX_FILE_BYTES = 2_000_000
 MAX_WITNESS_STEPS = 128
 MAX_WITNESS_ACTIONS = 256
-_TIERS = {
+_STARTER_TIERS = {
     "team1": ("basic", "basic", "reactive", "reactive", "forecast"),
     "team2": ("basic", "basic", "reactive", "reactive", "forecast"),
     "team3": ("basic", "basic", "reactive", "forecast", "forecast"),
@@ -45,9 +45,10 @@ def content_hash(value):
 
 
 def team_slots(team_id):
+    """Return the team's five slot IDs and their original template defaults."""
     if team_id not in TEAM_IDS:
         raise ValueError("team_id must be team1 through team6.")
-    return {f"{team_id}-{index}": tier for index, tier in enumerate(_TIERS[team_id], 1)}
+    return {f"{team_id}-{index}": tier for index, tier in enumerate(_STARTER_TIERS[team_id], 1)}
 
 
 def _object(pairs):
@@ -226,8 +227,8 @@ def validate_pack(cases, witnesses, team_id, *, replay=True):
             raise ValueError("Use each of your five assigned slots exactly once.")
         if not isinstance(case, dict) or case.get("version") != FP_VERSION or case.get("horizon") != 36:
             raise ValueError("Use the exact current project version and the 36-minute horizon.")
-        if case.get("difficulty") != slots[slot]:
-            raise ValueError("The case difficulty does not match its assigned slot: " + slot)
+        if case.get("difficulty") not in FP_TIERS:
+            raise ValueError("Choose a published difficulty for each case: basic, reactive, or forecast.")
         if not isinstance(case.get("case_id"), str) or case["case_id"] in ids:
             raise ValueError("Five cases must have distinct, nonempty case IDs.")
         validate_case(case)
@@ -248,7 +249,7 @@ def validate_pack(cases, witnesses, team_id, *, replay=True):
         "team_id": team_id, "horizon": 36, "case_count": 5,
         "content_hash": content_hash(normalized),
         "witnesses_hash": content_hash(witnesses),
-        "slots": [{"slot_id": entry["slot_id"], "tier": slots[entry["slot_id"]],
+        "slots": [{"slot_id": entry["slot_id"], "tier": entry["case"]["difficulty"],
                    "case_id": entry["case"]["case_id"], "case_hash": content_hash(entry["case"])}
                   for entry in normalized]}
     manifest["pack_hash"] = content_hash(manifest)

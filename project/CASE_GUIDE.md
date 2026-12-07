@@ -29,22 +29,16 @@ The solver submission schedule and December 21 final source deadline are in the
 
 ## Your five slots
 
-Use the exact slot IDs and difficulty levels returned by
-`framework.case_submission.team_slots`. The quotas are:
+Use your team's five slot IDs once each, such as `team1-1` through `team1-5`.
+Choose Basic, Reactive, or Forecast independently for each case. Any mix is
+allowed, including five cases at the same difficulty. Set each case's
+`difficulty` to match the situation you designed.
 
-| Team | Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 |
-|---|---|---|---|---|---|
-| `team1` | Basic | Basic | Reactive | Reactive | Forecast |
-| `team2` | Basic | Basic | Reactive | Reactive | Forecast |
-| `team3` | Basic | Basic | Reactive | Forecast | Forecast |
-| `team4` | Basic | Basic | Reactive | Forecast | Forecast |
-| `team5` | Basic | Reactive | Reactive | Forecast | Forecast |
-| `team6` | Basic | Reactive | Reactive | Forecast | Forecast |
+You can test cases locally before assigning them to team slots. When you package
+your five cases, `--team` records your team in the case ZIP.
 
-For example, `team3-4` is Team 3's fourth slot and must be Forecast. Six teams ×
-five slots make **30 team-contributed evaluation cases**, ten per difficulty.
-Revisions use the same assigned slots and do not add cases to the total.
-The fixed Public examples and independent Hidden cases stay in place.
+Six teams contribute **30 cases** in total. Revisions use the same five slot
+IDs and replace earlier cases for those slots.
 
 Your five cases are not published to other teams. You know your own cases, but
 not the other teams' cases. Keep case files and witnesses out of public
@@ -60,6 +54,7 @@ baseline is required with your cases.
 
 Run all commands below from `project/`, after the setup in [README.md](README.md).
 The example uses `team1`; change `TEAM` and every later `--team team1` to your team.
+Set `DIFFICULTIES` to the five template levels you want to start with.
 The templates are starting points. Develop distinct situations by editing the
 copied cases; changing only their names is not the purpose of this contribution.
 
@@ -71,10 +66,11 @@ from pathlib import Path
 from framework.case_submission import team_slots
 
 TEAM = "team1"
+DIFFICULTIES = ["basic", "basic", "reactive", "reactive", "forecast"]
 folder = Path("local_cases")
 folder.mkdir(exist_ok=True)
 entries = []
-for slot_id, tier in team_slots(TEAM).items():
+for slot_id, tier in zip(team_slots(TEAM), DIFFICULTIES, strict=True):
     template = Path("data/templates") / (tier + ".json")
     case = copy.deepcopy(json.loads(template.read_text(encoding="utf-8")))
     case["case_id"] = slot_id + "-travel"
@@ -101,7 +97,7 @@ versions instead of overwriting them accidentally.
 
 Start with one decision: an arrival obligation, a conditional allowance, a refund
 exception, or a paid backup hold. Then add a clear interaction appropriate to the
-slot's difficulty. [BENCHMARK.md](BENCHMARK.md) explains the operational behavior.
+case's difficulty. [BENCHMARK.md](BENCHMARK.md) explains the operational behavior.
 
 | If you change… | Keep these representations consistent |
 |---|---|
@@ -177,12 +173,12 @@ Inside a quantifier, `item` means an offer or live hold being examined.
 
 Keep the required `hotel-terms`, `hotel-bulletin`, `traveler-profile` and
 `transport-guide` documents. Use the current project version, supported modes
-(`flight`, `train`, `coach`), and the assigned difficulty. Full field validation
+(`flight`, `train`, `coach`), and a published difficulty. Full field validation
 is defined in [world_factory.py](framework/world_factory.py).
 
 Use clear, realistic travel conditions from the
 [supported condition combinations](BENCHMARK.md#supported-condition-combinations).
-Keep the difficulty appropriate to the assigned slot. A new case should involve
+Match the difficulty to the decisions the traveler faces. A new case should involve
 a meaningful decision, not just different names or amounts. Do not use a team's
 identity, private information, arbitrary secret rules or confusing nonsense as
 travel conditions. Required facts must be available through the published tools

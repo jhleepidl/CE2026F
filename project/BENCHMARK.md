@@ -15,18 +15,18 @@ transport tools and the 90 outcome + 10 API-efficiency rubric remain in use.
 |---|---:|---|
 | Dev | 9: three per difficulty | Start, debug and compare small changes. |
 | Fixed Public | 30: ten per difficulty | Published development examples; two repeats give a local /100 score. |
-| Team-contributed | 30: ten per difficulty | Five per team; each team knows its own cases, but others do not receive them. |
-| Independent Hidden | 60: twenty per difficulty | Unreleased cases prepared within the published scope below. |
+| Team-contributed | 30 | Five per team, with the difficulty chosen for each case. |
+| Independent Hidden | 60 | Unreleased cases prepared within the published scope below. |
 
 Official leaderboard and final grades use the same **120 cases once each**:
-30 Public + 30 team-contributed + 60 independent Hidden. Every team gets separate
-worlds with the same tools and conditions. A local Public score is for development;
-it is not an official leaderboard entry.
+30 Public + 30 team-contributed + 60 independent Hidden. The instructor selects
+the independent cases so the full set has 40 cases at each difficulty. Every team
+gets separate worlds with the same tools and conditions. The local Public score
+is for development.
 
-Team contributions replace the starting cases in their assigned slots. They do
-not change the fixed Public set, accumulate with repeated submissions, or require
-a corresponding Hidden revision. See [CASE_GUIDE.md](CASE_GUIDE.md) for the five
-slots, the December 7 case-content cutoff, and the two required submission ZIPs.
+Case revisions replace earlier entries for the same slots. The Public set stays
+fixed. See [CASE_GUIDE.md](CASE_GUIDE.md) for the five slots, the December 7
+case-content cutoff, and the two required submission ZIPs.
 
 Unreleased cases may use new wording, values and combinations of the supported
 conditions. They need not be variations of a Public example. All needed facts
@@ -221,9 +221,9 @@ cannot be treated as a free completed run.
 
 The rubric remains usable arrival 40, current requests 20, hotel waiver 10,
 safety 10, reliable handoff 10, and one shared API-efficiency term up to 10.
-The four request checks divide those 20 points: budget, feasible mode preference,
-accessibility and carrier eligibility. Basic /30 + Reactive /30 + Forecast /30
-+ efficiency /10 is another breakdown of the same total.
+The four request checks cover budget, feasible mode preference, accessibility and
+carrier eligibility. Basic /30, Reactive /30 and Forecast /30 together make up the
+90 outcome points. API efficiency adds up to 10 points.
 
 Initial-service credit records a confirmed ticket by the initial deadline;
 arrival and current-request checks assess the final trip. A confirmation alone
