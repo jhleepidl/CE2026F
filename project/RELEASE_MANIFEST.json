@@ -14,9 +14,9 @@
   ],
   "protected_files": {
     ".env.example": "3f43ce53940616605c2fb4da755c53745c70fed4bf5a02a9a401604ce52d9a2e",
-    "BENCHMARK.md": "c1ba21d5ca12cbe3130ce16e2ff6b08748fb31a771a791de5912481a80eeddf3",
-    "CASE_GUIDE.md": "b6093a07f0bd0ad8e361c0ca2a7dfc4cc8995fbca1c77dd655d72fd101b743dd",
-    "README.md": "c6c25d2fa794020410b445203dde6098119301541c9178aab8101e660f8275d4",
+    "BENCHMARK.md": "07d6f802462d2c96fbedd6e02e7cd1e68e3f691d27fd74ac0256e941fd435925",
+    "CASE_GUIDE.md": "9dd53f0838aeca9a238fa42ffccfe5dcbdfceb04b0418d43f31d18f8f100be1c",
+    "README.md": "143f4955be12d819ab1bda6162beddd4cf4041abb25539f9297243c07cb25d90",
     "data/MANIFEST.json": "3355ac028be48435bf56a18984a9087ffedc658d1eb90619fdde28a6b64b2797",
     "data/README.md": "1dac7f149d118926888a095499003238ea3e01048837d69f35ff630140b5e8c9",
     "data/catalog.jsonl": "fee54b6783453bbf88cfb9992c2a74c5677ec4497c493b74ab74507be3fc5b9b",

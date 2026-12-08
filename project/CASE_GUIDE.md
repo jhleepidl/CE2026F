@@ -21,7 +21,7 @@ the three-file solver ZIP from `submit.py`, and the five-case ZIP from
 `submit_cases.py`. Include the case ZIP even when its cases have not changed.
 
 You may revise and submit your five cases together with your solver through
-**December 7, 2026 (KST), inclusive**. From **December 8**, continue sending your
+**December 13, 2026 (KST), inclusive**. From **December 14**, continue sending your
 same accepted case content with each new solver submission. You may regenerate
 witnesses for unchanged cases; this does not change the accepted case content.
 The solver submission schedule and December 21 final source deadline are in the
@@ -228,7 +228,7 @@ existing course submission address. The source ZIP contains only `config.py`,
 ZIP contains the five cases, witnesses and its generated manifest. Do not add
 keys, framework files, run reports or extra solver modules.
 
-From December 8, keep attaching the same accepted cases with every solver ZIP.
+From December 14, keep attaching the same accepted cases with every solver ZIP.
 Do not silently revise case content after the cutoff. Regenerating a witness does
 not authorize changing a case. Every official leaderboard entry covers the
 complete common evaluation set. An LLM, multiple agents or a minimum number of

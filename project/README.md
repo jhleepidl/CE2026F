@@ -383,8 +383,8 @@ or final submission:
    difficulty of each case. Include the ZIP even if the cases are unchanged.
    It contains the case data, replay witnesses and a manifest.
 
-Cases are submitted continuously through **December 7, 2026 (KST), inclusive**.
-From December 8, attach the same accepted case content with new solver versions.
+Cases are submitted continuously through **December 13, 2026 (KST), inclusive**.
+From December 14, attach the same accepted case content with new solver versions.
 Witness traces may be regenerated without changing that case content. The final
 solver is due **December 21**, with the exact time announced separately.
 No notebook, API key, separate report or AI-use disclosure is required. AI coders
@@ -396,7 +396,7 @@ Official evaluation includes 30 fixed Public cases, 30 team-contributed cases
 and 60 independent Hidden cases. Each team knows its own five contributions;
 the other teams' contributions and the independent Hidden cases are not released.
 Unreleased cases stay within the [published benchmark scope](BENCHMARK.md).
-The case-content cutoff is December 7. A later common selection may change
+The team case-content cutoff is December 13. A later common selection may change
 examples within that scope, without introducing new capabilities.
 
 Every leaderboard comparison accounts for all cases and their API costs on the

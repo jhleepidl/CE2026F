@@ -131,16 +131,16 @@ entry. The maximum remains 100, with no points for a particular architecture.
 
 | Date in 2026, Korean time | What happens |
 |---|---|
-| Through December 7, inclusive | Submit or revise your five cases with each solver submission. |
-| From December 8 | Attach the same accepted cases while improving your solver. |
+| Through December 13, inclusive | Submit or revise your five cases with each solver submission. |
+| From December 14 | Attach the same accepted cases while improving your solver. |
 | Through December 13 | At most one leaderboard grading request per team per calendar day. |
 | December 14–19, inclusive | No daily limit on leaderboard grading requests. |
 | From December 20 | Interim leaderboard grading requests are closed. |
 | December 21 | Final source submission is due; exact time announced separately. |
 
-December 7 is the case-content cutoff, not a single submission day. Cases
-received by then may finish review later. Any necessary correctness fixes will
-be explained and applied consistently to the common evaluation set.
+Cases received by the December 13 cutoff may finish review later. Any necessary
+correctness fixes will be explained and applied consistently to the common
+evaluation set.
 
 ## Updating from v9
 

@@ -25,17 +25,17 @@ gets separate worlds with the same tools and conditions. The local Public score
 is for development.
 
 Case revisions replace earlier entries for the same slots. The Public set stays
-fixed. See [CASE_GUIDE.md](CASE_GUIDE.md) for the five slots, the December 7
-case-content cutoff, and the two required submission ZIPs.
+fixed. See [CASE_GUIDE.md](CASE_GUIDE.md) for the five slots, the December 13
+team case-content cutoff, and the two required submission ZIPs.
 
 Unreleased cases may use new wording, values and combinations of the supported
 conditions. They need not be variations of a Public example. All needed facts
 are available through initial observations, discoverable sources or arrived
 updates; there are no secret scoring rules or unannounced tool capabilities.
-The supported condition scope closes with the December 7 cutoff. A later common
-selection, including the final evaluation, stays within that scope. Necessary
-correctness repairs are explained and applied consistently. Scores from different
-evaluation-set versions are not mixed.
+The supported condition scope was fixed on December 7. Revised team cases and
+later common selections, including the final evaluation, stay within that scope.
+Necessary correctness repairs are explained and applied consistently. Scores from
+different evaluation-set versions are not mixed.
 
 ## What changes across the difficulties?
 
